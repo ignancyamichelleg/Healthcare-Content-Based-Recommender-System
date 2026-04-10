@@ -9,11 +9,9 @@
 
 ## Group Members
 
-| Student Name | Student ID |
-|---|---|
-| Ignancya Michelle George | 300460808 |
-| Mamoona Zafar | 300504448 |
-| Juan Sebastian Ramirez Acuna | 300459414 |
+| Ignancya Michelle George | 
+| Mamoona Zafar | 
+| Juan Sebastian Ramirez Acuna |
 
 ---
 
